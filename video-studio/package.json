@@ -1,0 +1,26 @@
+{
+  "name": "class3-video-studio",
+  "version": "1.0.0",
+  "description": "Class 3 Annual Function Backstage LED Backdrop Studio",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "prepare-assets": "node scripts/prepare_assets.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.440",
+    "@remotion/transitions": "^4.0.440",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.440"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}

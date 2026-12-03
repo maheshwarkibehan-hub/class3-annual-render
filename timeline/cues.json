@@ -1,0 +1,122 @@
+{
+  "fps": 30,
+  "durationSec": 479.42,
+  "totalFrames": 14383,
+  "scenes": [
+    {
+      "id": "act01_summer_time",
+      "startSec": 0.0,
+      "endSec": 66.25,
+      "mood": "summer_sunny",
+      "shots": [
+        { "startSec": 0.0, "endSec": 7.8, "assetType": "yt_clip", "assetKey": "yt_summer_resort", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "cut" },
+        { "startSec": 7.8, "endSec": 16.0, "assetType": "ai_scene", "assetKey": "s01_summer_beach", "cameraMotion": "ken_burns", "transitionIn": "crossfade" },
+        { "startSec": 16.0, "endSec": 25.0, "assetType": "yt_clip", "assetKey": "yt_ocean_waves", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 25.0, "endSec": 33.0, "assetType": "yt_clip", "assetKey": "yt_summer_resort", "clipStartSec": 1.0, "cameraMotion": "pull_out", "transitionIn": "crossfade" },
+        { "startSec": 33.0, "endSec": 41.5, "assetType": "ai_scene", "assetKey": "s01_summer_beach", "cameraMotion": "pan_right", "transitionIn": "crossfade" },
+        { "startSec": 41.5, "endSec": 50.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_sunburst", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 50.0, "endSec": 58.0, "assetType": "yt_clip", "assetKey": "yt_music_rays", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 58.0, "endSec": 66.25, "assetType": "yt_clip", "assetKey": "yt_summer_resort", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act02_chale_jaise_hawaien",
+      "startSec": 66.25,
+      "endSec": 167.0,
+      "mood": "spring_breeze",
+      "shots": [
+        { "startSec": 66.25, "endSec": 75.5, "assetType": "ai_scene", "assetKey": "s02_spring_breeze", "cameraMotion": "pull_out", "transitionIn": "crossfade" },
+        { "startSec": 75.5, "endSec": 85.0, "assetType": "yt_clip", "assetKey": "yt_spring_petals", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 85.0, "endSec": 95.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_garden", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 95.0, "endSec": 105.0, "assetType": "yt_clip", "assetKey": "yt_forest_godrays", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 105.0, "endSec": 115.0, "assetType": "ai_scene", "assetKey": "s02_spring_breeze", "cameraMotion": "pan_left", "transitionIn": "crossfade" },
+        { "startSec": 115.0, "endSec": 126.0, "assetType": "yt_clip", "assetKey": "yt_dream_ribbons", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 126.0, "endSec": 136.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_canopy", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 136.0, "endSec": 146.5, "assetType": "yt_clip", "assetKey": "yt_spring_petals", "clipStartSec": 3.0, "cameraMotion": "steady", "transitionIn": "crossfade" },
+        { "startSec": 146.5, "endSec": 156.5, "assetType": "yt_clip", "assetKey": "yt_music_rays", "clipStartSec": 1.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 156.5, "endSec": 167.0, "assetType": "yt_clip", "assetKey": "yt_dream_ribbons", "clipStartSec": 0.0, "cameraMotion": "pull_out", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act03_chak_dhoom_dhoom",
+      "startSec": 167.0,
+      "endSec": 298.5,
+      "mood": "monsoon_magic",
+      "shots": [
+        { "startSec": 167.0, "endSec": 176.0, "assetType": "yt_clip", "assetKey": "yt_rain_cartoon", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "cut" },
+        { "startSec": 176.0, "endSec": 187.0, "assetType": "ai_scene", "assetKey": "s03_monsoon_rainbow", "cameraMotion": "ken_burns", "transitionIn": "crossfade" },
+        { "startSec": 187.0, "endSec": 198.0, "assetType": "yt_clip", "assetKey": "yt_nature_waterfalls", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 198.0, "endSec": 210.0, "assetType": "yt_clip", "assetKey": "yt_rain_cartoon", "clipStartSec": 2.0, "cameraMotion": "steady", "transitionIn": "whip" },
+        { "startSec": 210.0, "endSec": 222.0, "assetType": "ai_scene", "assetKey": "s03_monsoon_rainbow", "cameraMotion": "pan_right", "transitionIn": "crossfade" },
+        { "startSec": 222.0, "endSec": 234.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_canopy", "clipStartSec": 2.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 234.0, "endSec": 246.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_garden", "clipStartSec": 1.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 246.0, "endSec": 258.0, "assetType": "yt_clip", "assetKey": "yt_nature_waterfalls", "clipStartSec": 0.0, "cameraMotion": "steady", "transitionIn": "crossfade" },
+        { "startSec": 258.0, "endSec": 270.0, "assetType": "ai_scene", "assetKey": "s03_monsoon_rainbow", "cameraMotion": "dramatic_zoom", "transitionIn": "crossfade" },
+        { "startSec": 270.0, "endSec": 284.0, "assetType": "yt_clip", "assetKey": "yt_dream_ribbons", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 284.0, "endSec": 298.5, "assetType": "yt_clip", "assetKey": "yt_carnival_stage", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act04_thandi_hawayein",
+      "startSec": 298.5,
+      "endSec": 323.5,
+      "mood": "twilight_dream",
+      "shots": [
+        { "startSec": 298.5, "endSec": 307.0, "assetType": "ai_scene", "assetKey": "s04_twilight_fireflies", "cameraMotion": "ken_burns", "transitionIn": "crossfade" },
+        { "startSec": 307.0, "endSec": 315.5, "assetType": "yt_clip", "assetKey": "yt_aurora_waves", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 315.5, "endSec": 323.5, "assetType": "yt_clip", "assetKey": "yt_sky_lanterns", "clipStartSec": 0.0, "cameraMotion": "steady", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act05_playful_rhythm",
+      "startSec": 323.5,
+      "endSec": 363.0,
+      "mood": "playful_rainbow",
+      "shots": [
+        { "startSec": 323.5, "endSec": 332.0, "assetType": "ai_scene", "assetKey": "s05_playful_abstract", "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 332.0, "endSec": 341.0, "assetType": "yt_clip", "assetKey": "yt_kids_shapes", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 341.0, "endSec": 350.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_bubbles", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 350.0, "endSec": 357.0, "assetType": "yt_clip", "assetKey": "yt_rainbow_sunburst", "clipStartSec": 2.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 357.0, "endSec": 363.0, "assetType": "yt_clip", "assetKey": "yt_music_rays", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act06a_skit_storm_threat",
+      "startSec": 363.0,
+      "endSec": 393.0,
+      "mood": "storm_threat",
+      "shots": [
+        { "startSec": 363.0, "endSec": 368.5, "assetType": "yt_clip", "assetKey": "yt_thunder_clouds", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "cut" },
+        { "startSec": 368.5, "endSec": 375.5, "assetType": "yt_clip", "assetKey": "yt_storm_vortex", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 375.5, "endSec": 385.5, "assetType": "ai_scene", "assetKey": "s06a_storm_threat", "cameraMotion": "dramatic_zoom", "transitionIn": "crossfade" },
+        { "startSec": 385.5, "endSec": 393.0, "assetType": "yt_clip", "assetKey": "yt_thunder_clouds", "clipStartSec": 2.0, "cameraMotion": "steady", "transitionIn": "crossfade" }
+      ]
+    },
+    {
+      "id": "act06b_skit_earth_saved",
+      "startSec": 393.0,
+      "endSec": 415.75,
+      "mood": "earth_bloom",
+      "shots": [
+        { "startSec": 393.0, "endSec": 400.5, "assetType": "ai_scene", "assetKey": "s06b_earth_bloom", "cameraMotion": "pull_out", "transitionIn": "zoom_fade" },
+        { "startSec": 400.5, "endSec": 407.0, "assetType": "yt_clip", "assetKey": "yt_forest_godrays", "clipStartSec": 1.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 407.0, "endSec": 415.75, "assetType": "ai_scene", "assetKey": "s06c_glowing_earth", "cameraMotion": "ken_burns", "transitionIn": "zoom_fade" }
+      ]
+    },
+    {
+      "id": "act07_finale_tararumpum",
+      "startSec": 415.75,
+      "endSec": 479.42,
+      "mood": "finale_lanterns",
+      "shots": [
+        { "startSec": 415.75, "endSec": 425.0, "assetType": "yt_clip", "assetKey": "yt_carnival_stage", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 425.0, "endSec": 435.0, "assetType": "ai_scene", "assetKey": "s07_finale_lanterns", "cameraMotion": "ken_burns", "transitionIn": "crossfade" },
+        { "startSec": 435.0, "endSec": 445.0, "assetType": "yt_clip", "assetKey": "yt_sky_lanterns", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 445.0, "endSec": 455.0, "assetType": "yt_clip", "assetKey": "yt_fireworks_gold", "clipStartSec": 0.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 455.0, "endSec": 464.5, "assetType": "yt_clip", "assetKey": "yt_rainbow_garden", "clipStartSec": 1.0, "cameraMotion": "push_in", "transitionIn": "crossfade" },
+        { "startSec": 464.5, "endSec": 472.0, "assetType": "yt_clip", "assetKey": "yt_fireworks_gold", "clipStartSec": 4.0, "cameraMotion": "push_in", "transitionIn": "whip" },
+        { "startSec": 472.0, "endSec": 479.42, "assetType": "ai_scene", "assetKey": "s07_finale_lanterns", "cameraMotion": "pull_out", "transitionIn": "crossfade" }
+      ]
+    }
+  ]
+}

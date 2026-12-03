@@ -1,0 +1,311 @@
+{
+  "s01_summer_beach": {
+    "path": "assets/scenes/s01_summer_beach.png"
+  },
+  "s01_summer_beach.png": {
+    "path": "assets/scenes/s01_summer_beach.png"
+  },
+  "assets/scenes/s01_summer_beach.png": {
+    "path": "assets/scenes/s01_summer_beach.png"
+  },
+  "s02_spring_breeze": {
+    "path": "assets/scenes/s02_spring_breeze.png"
+  },
+  "s02_spring_breeze.png": {
+    "path": "assets/scenes/s02_spring_breeze.png"
+  },
+  "assets/scenes/s02_spring_breeze.png": {
+    "path": "assets/scenes/s02_spring_breeze.png"
+  },
+  "s03_monsoon_rainbow": {
+    "path": "assets/scenes/s03_monsoon_rainbow.png"
+  },
+  "s03_monsoon_rainbow.png": {
+    "path": "assets/scenes/s03_monsoon_rainbow.png"
+  },
+  "assets/scenes/s03_monsoon_rainbow.png": {
+    "path": "assets/scenes/s03_monsoon_rainbow.png"
+  },
+  "s04_twilight_fireflies": {
+    "path": "assets/scenes/s04_twilight_fireflies.png"
+  },
+  "s04_twilight_fireflies.png": {
+    "path": "assets/scenes/s04_twilight_fireflies.png"
+  },
+  "assets/scenes/s04_twilight_fireflies.png": {
+    "path": "assets/scenes/s04_twilight_fireflies.png"
+  },
+  "s05_playful_abstract": {
+    "path": "assets/scenes/s05_playful_abstract.png"
+  },
+  "s05_playful_abstract.png": {
+    "path": "assets/scenes/s05_playful_abstract.png"
+  },
+  "assets/scenes/s05_playful_abstract.png": {
+    "path": "assets/scenes/s05_playful_abstract.png"
+  },
+  "s06a_storm_threat": {
+    "path": "assets/scenes/s06a_storm_threat.png"
+  },
+  "s06a_storm_threat.png": {
+    "path": "assets/scenes/s06a_storm_threat.png"
+  },
+  "assets/scenes/s06a_storm_threat.png": {
+    "path": "assets/scenes/s06a_storm_threat.png"
+  },
+  "s06b_earth_bloom": {
+    "path": "assets/scenes/s06b_earth_bloom.png"
+  },
+  "s06b_earth_bloom.png": {
+    "path": "assets/scenes/s06b_earth_bloom.png"
+  },
+  "assets/scenes/s06b_earth_bloom.png": {
+    "path": "assets/scenes/s06b_earth_bloom.png"
+  },
+  "s06c_glowing_earth": {
+    "path": "assets/scenes/s06c_glowing_earth.png"
+  },
+  "s06c_glowing_earth.png": {
+    "path": "assets/scenes/s06c_glowing_earth.png"
+  },
+  "assets/scenes/s06c_glowing_earth.png": {
+    "path": "assets/scenes/s06c_glowing_earth.png"
+  },
+  "s07_finale_lanterns": {
+    "path": "assets/scenes/s07_finale_lanterns.png"
+  },
+  "s07_finale_lanterns.png": {
+    "path": "assets/scenes/s07_finale_lanterns.png"
+  },
+  "assets/scenes/s07_finale_lanterns.png": {
+    "path": "assets/scenes/s07_finale_lanterns.png"
+  },
+  "yt_aurora_waves": {
+    "path": "assets/yt_clips/yt_aurora_waves.mp4",
+    "durationFrames": 480
+  },
+  "yt_aurora_waves.mp4": {
+    "path": "assets/yt_clips/yt_aurora_waves.mp4",
+    "durationFrames": 480
+  },
+  "assets/yt_clips/yt_aurora_waves.mp4": {
+    "path": "assets/yt_clips/yt_aurora_waves.mp4",
+    "durationFrames": 480
+  },
+  "yt_carnival_stage": {
+    "path": "assets/yt_clips/yt_carnival_stage.mp4",
+    "durationFrames": 234
+  },
+  "yt_carnival_stage.mp4": {
+    "path": "assets/yt_clips/yt_carnival_stage.mp4",
+    "durationFrames": 234
+  },
+  "assets/yt_clips/yt_carnival_stage.mp4": {
+    "path": "assets/yt_clips/yt_carnival_stage.mp4",
+    "durationFrames": 234
+  },
+  "yt_dream_ribbons": {
+    "path": "assets/yt_clips/yt_dream_ribbons.mp4",
+    "durationFrames": 300
+  },
+  "yt_dream_ribbons.mp4": {
+    "path": "assets/yt_clips/yt_dream_ribbons.mp4",
+    "durationFrames": 300
+  },
+  "assets/yt_clips/yt_dream_ribbons.mp4": {
+    "path": "assets/yt_clips/yt_dream_ribbons.mp4",
+    "durationFrames": 300
+  },
+  "yt_fireworks_gold": {
+    "path": "assets/yt_clips/yt_fireworks_gold.mp4",
+    "durationFrames": 540
+  },
+  "yt_fireworks_gold.mp4": {
+    "path": "assets/yt_clips/yt_fireworks_gold.mp4",
+    "durationFrames": 540
+  },
+  "assets/yt_clips/yt_fireworks_gold.mp4": {
+    "path": "assets/yt_clips/yt_fireworks_gold.mp4",
+    "durationFrames": 540
+  },
+  "yt_forest_godrays": {
+    "path": "assets/yt_clips/yt_forest_godrays.mp4",
+    "durationFrames": 484
+  },
+  "yt_forest_godrays.mp4": {
+    "path": "assets/yt_clips/yt_forest_godrays.mp4",
+    "durationFrames": 484
+  },
+  "assets/yt_clips/yt_forest_godrays.mp4": {
+    "path": "assets/yt_clips/yt_forest_godrays.mp4",
+    "durationFrames": 484
+  },
+  "yt_kids_shapes": {
+    "path": "assets/yt_clips/yt_kids_shapes.mp4",
+    "durationFrames": 436
+  },
+  "yt_kids_shapes.mp4": {
+    "path": "assets/yt_clips/yt_kids_shapes.mp4",
+    "durationFrames": 436
+  },
+  "assets/yt_clips/yt_kids_shapes.mp4": {
+    "path": "assets/yt_clips/yt_kids_shapes.mp4",
+    "durationFrames": 436
+  },
+  "yt_music_rays": {
+    "path": "assets/yt_clips/yt_music_rays.mp4",
+    "durationFrames": 300
+  },
+  "yt_music_rays.mp4": {
+    "path": "assets/yt_clips/yt_music_rays.mp4",
+    "durationFrames": 300
+  },
+  "assets/yt_clips/yt_music_rays.mp4": {
+    "path": "assets/yt_clips/yt_music_rays.mp4",
+    "durationFrames": 300
+  },
+  "yt_nature_waterfalls": {
+    "path": "assets/yt_clips/yt_nature_waterfalls.mp4",
+    "durationFrames": 300
+  },
+  "yt_nature_waterfalls.mp4": {
+    "path": "assets/yt_clips/yt_nature_waterfalls.mp4",
+    "durationFrames": 300
+  },
+  "assets/yt_clips/yt_nature_waterfalls.mp4": {
+    "path": "assets/yt_clips/yt_nature_waterfalls.mp4",
+    "durationFrames": 300
+  },
+  "yt_ocean_waves": {
+    "path": "assets/yt_clips/yt_ocean_waves.mp4",
+    "durationFrames": 450
+  },
+  "yt_ocean_waves.mp4": {
+    "path": "assets/yt_clips/yt_ocean_waves.mp4",
+    "durationFrames": 450
+  },
+  "assets/yt_clips/yt_ocean_waves.mp4": {
+    "path": "assets/yt_clips/yt_ocean_waves.mp4",
+    "durationFrames": 450
+  },
+  "yt_rainbow_bubbles": {
+    "path": "assets/yt_clips/yt_rainbow_bubbles.mp4",
+    "durationFrames": 300
+  },
+  "yt_rainbow_bubbles.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_bubbles.mp4",
+    "durationFrames": 300
+  },
+  "assets/yt_clips/yt_rainbow_bubbles.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_bubbles.mp4",
+    "durationFrames": 300
+  },
+  "yt_rainbow_canopy": {
+    "path": "assets/yt_clips/yt_rainbow_canopy.mp4",
+    "durationFrames": 530
+  },
+  "yt_rainbow_canopy.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_canopy.mp4",
+    "durationFrames": 530
+  },
+  "assets/yt_clips/yt_rainbow_canopy.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_canopy.mp4",
+    "durationFrames": 530
+  },
+  "yt_rainbow_garden": {
+    "path": "assets/yt_clips/yt_rainbow_garden.mp4",
+    "durationFrames": 300
+  },
+  "yt_rainbow_garden.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_garden.mp4",
+    "durationFrames": 300
+  },
+  "assets/yt_clips/yt_rainbow_garden.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_garden.mp4",
+    "durationFrames": 300
+  },
+  "yt_rainbow_sunburst": {
+    "path": "assets/yt_clips/yt_rainbow_sunburst.mp4",
+    "durationFrames": 900
+  },
+  "yt_rainbow_sunburst.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_sunburst.mp4",
+    "durationFrames": 900
+  },
+  "assets/yt_clips/yt_rainbow_sunburst.mp4": {
+    "path": "assets/yt_clips/yt_rainbow_sunburst.mp4",
+    "durationFrames": 900
+  },
+  "yt_rain_cartoon": {
+    "path": "assets/yt_clips/yt_rain_cartoon.mp4",
+    "durationFrames": 450
+  },
+  "yt_rain_cartoon.mp4": {
+    "path": "assets/yt_clips/yt_rain_cartoon.mp4",
+    "durationFrames": 450
+  },
+  "assets/yt_clips/yt_rain_cartoon.mp4": {
+    "path": "assets/yt_clips/yt_rain_cartoon.mp4",
+    "durationFrames": 450
+  },
+  "yt_sky_lanterns": {
+    "path": "assets/yt_clips/yt_sky_lanterns.mp4",
+    "durationFrames": 450
+  },
+  "yt_sky_lanterns.mp4": {
+    "path": "assets/yt_clips/yt_sky_lanterns.mp4",
+    "durationFrames": 450
+  },
+  "assets/yt_clips/yt_sky_lanterns.mp4": {
+    "path": "assets/yt_clips/yt_sky_lanterns.mp4",
+    "durationFrames": 450
+  },
+  "yt_spring_petals": {
+    "path": "assets/yt_clips/yt_spring_petals.mp4",
+    "durationFrames": 450
+  },
+  "yt_spring_petals.mp4": {
+    "path": "assets/yt_clips/yt_spring_petals.mp4",
+    "durationFrames": 450
+  },
+  "assets/yt_clips/yt_spring_petals.mp4": {
+    "path": "assets/yt_clips/yt_spring_petals.mp4",
+    "durationFrames": 450
+  },
+  "yt_storm_vortex": {
+    "path": "assets/yt_clips/yt_storm_vortex.mp4",
+    "durationFrames": 438
+  },
+  "yt_storm_vortex.mp4": {
+    "path": "assets/yt_clips/yt_storm_vortex.mp4",
+    "durationFrames": 438
+  },
+  "assets/yt_clips/yt_storm_vortex.mp4": {
+    "path": "assets/yt_clips/yt_storm_vortex.mp4",
+    "durationFrames": 438
+  },
+  "yt_summer_resort": {
+    "path": "assets/yt_clips/yt_summer_resort.mp4",
+    "durationFrames": 234
+  },
+  "yt_summer_resort.mp4": {
+    "path": "assets/yt_clips/yt_summer_resort.mp4",
+    "durationFrames": 234
+  },
+  "assets/yt_clips/yt_summer_resort.mp4": {
+    "path": "assets/yt_clips/yt_summer_resort.mp4",
+    "durationFrames": 234
+  },
+  "yt_thunder_clouds": {
+    "path": "assets/yt_clips/yt_thunder_clouds.mp4",
+    "durationFrames": 309
+  },
+  "yt_thunder_clouds.mp4": {
+    "path": "assets/yt_clips/yt_thunder_clouds.mp4",
+    "durationFrames": 309
+  },
+  "assets/yt_clips/yt_thunder_clouds.mp4": {
+    "path": "assets/yt_clips/yt_thunder_clouds.mp4",
+    "durationFrames": 309
+  }
+}

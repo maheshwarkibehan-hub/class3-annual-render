@@ -1,0 +1,11 @@
+node_modules/
+raw_yt/
+video-studio/node_modules/
+video-studio/build/
+video-studio/chunks/
+video-studio/public/assets/
+output/
+*.WAV
+*.wav
+*.mp3
+*.m4a
